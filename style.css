@@ -1,0 +1,133 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Josenfin Sans" sans-serif;
+
+}
+.hero{
+    background-image:  url('img11.jpg');
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+
+}
+.navber{
+    display: flex;
+    justify-content: space-around;
+    gap: 30%;
+    padding-top: 40px;
+    
+}
+
+
+.logo{
+    font-size: 30px;
+    font-weight: bold;
+}
+.btn{
+    
+    text-decoration: none;
+    background-color: rgb(4, 79, 165);
+    color: white;
+    padding: 20px 40px;
+    font-size: 20px;
+
+}
+.home-page{
+    padding-left: 10%;
+    padding-top: 10%;
+    
+}
+.hero-text h1{
+    font-size: 4em;
+    color: rgba(7, 7, 7, 0.87);
+    font-weight: bold;
+    
+}
+.hero-text  p{
+    font-size: 25px;
+    line-height: 1.2;
+    color: #555;
+}
+span{
+    color: hsl(0, 0%, 95%);
+    background-color: black;
+    
+}
+
+.about-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 60px 80px;
+
+}
+.about img{
+    width: 90%;
+      
+}
+.about-text h1
+{
+    font-size: 4em;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+.about-text p{
+    font-size: 1.5em;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    color: #555;
+}
+
+
+.services {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.services h2 {
+  font-size: 4rem;
+  margin-bottom: 40px;
+  font-weight: 600;
+}
+
+.service-container {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.service-card {
+
+  border-radius: 15px;
+  overflow: hidden;
+  width: 300px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  
+}
+
+
+.service-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+
+.service-card h3 {
+  font-size: 1.6rem;
+  margin: 15px 0 10px;
+  font-weight: 600;
+}
+
+.service-card p {
+  font-size: 1.1rem;
+  padding: 0 15px 20px;
+  color: #555;
+}
+
+
